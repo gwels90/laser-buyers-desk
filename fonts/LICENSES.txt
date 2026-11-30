@@ -1,0 +1,4 @@
+Self-hosted fonts (subset to Latin, WOFF2). Both are licensed under the SIL Open Font License 1.1: https://openfontlicense.org
+- zillaslab-700.woff2: Zilla Slab Bold. Copyright 2017 The Mozilla Foundation. Designed by Typotheque.
+- plexmono-500.woff2: IBM Plex Mono Medium. Copyright 2017 IBM Corp.
+The wordmark in logo.svg and og-default.png uses Zilla Slab Bold converted to outlines.
