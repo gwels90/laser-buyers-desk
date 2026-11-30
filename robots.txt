@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gwels90.github.io/laser-buyers-desk/sitemap.xml
